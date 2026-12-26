@@ -177,6 +177,7 @@ flowchart TD
 | Security analysis | Static feature extraction and risk scoring |
 
 ## Project Structure
+<img width="985" height="616" alt="image" src="https://github.com/user-attachments/assets/9c8955eb-b026-4a0d-80cb-b5900463c659" />
 
 | File / Module | Responsibility |
 |---|---|
@@ -207,6 +208,10 @@ In the documented `socket.io` test:
 - Gemini explained the observed patterns while acknowledging the absence of external evidence.
 
 This is an important design principle: no retrieved evidence does not mean no security risk.
+
+output observed:
+<img width="1031" height="650" alt="image" src="https://github.com/user-attachments/assets/c2d4817b-4738-497b-8546-abf3d1ff2384" />
+
 
 ## Current Scope and Limitations
 
